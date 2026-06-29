@@ -1,0 +1,237 @@
+-- ===== DASKER HUB - Orion V2 Library =====
+
+local OrionLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/Backlostunking/ScriptLua/refs/heads/main/Orion-GB-V2.Lua"))()
+local executor = identifyexecutor and identifyexecutor() or getexecutorname and getexecutorname() or "غير معروف"
+
+-- ===== إنشاء النافذة =====
+local Window = OrionLib:MakeWindow({
+    Name = "Dasker Hub | تحديث فك",
+    HidePremium = false,
+    SaveConfig = true,
+    ConfigFolder = "DaskerHub",
+    IntroEnabled = true,
+    IntroText = "Dasker Hub | تحديث فك",
+    IntroIcon = "rbxassetid://75256345047275",
+    KeyToOpenWindow = "RightShift",
+})
+
+-- ===== دالة إرسال إشعار =====
+local function Notify(title, content, time)
+    time = time or 3
+    OrionLib:MakeNotification({
+        Name = title,
+        Content = content,
+        Image = "rbxassetid://4483345998",
+        Time = time
+    })
+end
+
+
+-- تبويب سكربتات
+local ScriptsTab = Window:MakeTab({
+    Name = "السكربتات",
+    PremiumOnly = false
+})
+
+ScriptsTab:AddParagraph("سكربتات جاهزة", "اختر السكربت المناسب")
+
+ScriptsTab:AddButton({
+    Name = "سكربت Admin",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://files.manuscdn.com/user_upload_by_module/session_file/310519663338783764/dmMPusHZfaBwFnzQ.lua"))()
+    end
+})
+
+ScriptsTab:AddButton({
+    Name = "Nokia Hub",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/Ndora1/Ndora1/main/Nokia%20Hub.lua'))()
+    end
+})
+
+ScriptsTab:AddButton({
+    Name = "infinite Yield",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+     loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-infinite-yield-237486"))()
+    end
+})
+ScriptsTab:AddButton({
+    Name = "auto fling op",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/GhostPlayer352/Test4/main/Auto%20Fling%20Player'))()
+    end
+})
+
+ScriptsTab:AddButton({
+    Name = "سكربت اندفاع",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://pastefy.app/lZwY1Wr3/raw"))()
+    end
+})
+
+ScriptsTab:AddParagraph("سكربت تغير سماء عندك")
+
+ScriptsTab:AddButton({
+    Name = "تغير سماء",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://pastefy.app/3AXuG28j/raw"))()
+    end
+})
+    
+-- تبويب النصوص
+local TextTab = Window:MakeTab({
+    Name = "سكربتات صمــله",
+    PremiumOnly = false
+})
+
+TextTab:AddParagraph("سكربتات صمله قويه 💪🏿")
+
+TextTab:AddButton({
+    Name = "VR7 Script",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/VR7ss/OMK/refs/heads/main/VR7-ON-TOP"))()
+    end
+})
+
+TextTab:AddButton({
+    Name = "Ghost Hub",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Original-ghosthub-59815"))()
+    end
+})
+
+TextTab:AddButton({
+    Name = "سكربت فلينق لمس",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet('https://pastebin.com/raw/TXMNj1yy'))()
+    end
+})
+TextTab:AddButton({
+    Name = "سكربت اغاني فقط اذا كان عندك قيمباس",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Brookhaven-RP-R4D-script-no-key-17562"))()
+    end
+    })
+    TextTab:AddButton({
+    Name = "سكربت زيو مره قوي",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Brookhaven-RP-ZEO-HUB-39924"))()
+    end
+    })
+    TextTab:AddButton({
+    Name = "سكربت REX ",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Brookhaven-RP-REXM-206004"))()
+    end
+    })
+-- ===== تشغيل المكتبة =====
+OrionLib:Init()
+
+-- ===== إشعار التحميل =====
+OrionLib:MakeNotification({
+    Name = "✅ Dasker Hub",
+    Content = "تم التحميل بنجاح!",
+    Image = "rbxassetid://4483345998",
+    Time = 5
+})
+
+print("✅ Dasker Hub Loaded!")
+print("Executor: " .. executor) 
+
+local TextTab = Window:MakeTab({
+    Name = "مضادات",
+    PremiumOnly = false
+})
+TextTab:AddParagraph("مضادات")
+
+TextTab:AddButton({
+    Name = "مضاد فلينق",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/NotAtomz/Atom-Scripts/refs/heads/main/anti%20fling"))()
+    end
+})
+
+TextTab:AddButton({
+    Name = "مضاد Afk",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/hassanxzayn-lua/Anti-afk/main/antiafkbyhassanxzyn"))()
+    end
+})
+ 
+TextTab:AddButton({
+    Name = "مضاد كلشيء",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Gaze-Anti-Bypass-but-Kind-of-Better-29119"))()
+    end
+})
+local TextTab = Window:MakeTab({
+    Name = "حياة سجن",
+    PremiumOnly = false
+})
+TextTab:AddParagraph("حياة سجن")
+
+TextTab:AddButton({
+    Name = "سكربت قط ",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/zenss555a/script/refs/heads/main/Prison-Life.lua"))()
+    end
+})
+
+TextTab:AddButton({
+    Name = "سكربت حياة سجن غالب انه ماراح اشتغل",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Prison-Life-Silent-Aim-62138"))()
+    end
+})
+local TextTab = Window:MakeTab({
+    Name = "قيمباس",
+    PremiumOnly = false
+})
+TextTab:AddParagraph("سكربت من صنع داسكر")
+
+TextTab:AddButton({
+    Name = "قيمباس",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://pastefy.app/bn6xhdNp/raw"))()
+    end
+})
+local TextTab = Window:MakeTab({
+    Name = "سكربتاتmm2 💪🏿",
+    PremiumOnly = false
+})
+TextTab:AddParagraph("سكربتاتmm2 💪🏿")
+
+TextTab:AddButton({
+    Name = "الله مدري اشسمه",
+    Callback = function()
+        Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Timebomb-Duels-Alpha-PhantomX-47124"))()
+    end
+})
+
+TextTab:AddButton({
+    Name = "سكربت بعد مدري اشسمه اتوقع اسمه ابو كهرباء",
+    Callback = function()
+      Notify("Dasker system", "جاري التحميل...", 3)
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Overdrive-h-125904"))()
+    end
+})
+  
