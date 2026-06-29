@@ -5,12 +5,12 @@ local executor = identifyexecutor and identifyexecutor() or getexecutorname and 
 
 -- ===== إنشاء النافذة =====
 local Window = OrionLib:MakeWindow({
-    Name = "Dasker Hub | تحديث فك",
+    Name = "Dasker Hub | اصدار تجريبي",
     HidePremium = false,
     SaveConfig = true,
     ConfigFolder = "DaskerHub",
     IntroEnabled = true,
-    IntroText = "Dasker Hub | تحديث فك",
+    IntroText = "Dasker Hub | اصدار تجريبي",
     IntroIcon = "rbxassetid://75256345047275",
     KeyToOpenWindow = "RightShift",
 })
